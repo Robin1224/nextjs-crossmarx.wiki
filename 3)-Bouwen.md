@@ -45,7 +45,7 @@ Wanneer ik de styling van een component wil veranderen, hoef ik dit component al
 
 Het grootste nadeel van Tailwind is echter dat het ervoor zorgt dat de Javascript code minder overzichtelijk wordt. Iedere component krijgt een hele hoop classes, waardoor het lastiger is om de structuur van de code te zien. Persoonlijk vind ik dit echter geen probleem. Ik kan mij voorstellen dat bij projecten op grotere schaal dit voor problemen kan zorgen, maar zelf had ik er maar weinig last van.
 
-Een ander nadeel van Tailwind is dat het lastiger is om styling te hergebruiken. Zo heeft ieder component individueel een lijst aan classes wat de styling van alleen dat component aangeeft. Uiteindelijk is dit in mijn project niet echt een probleem geweest, maar bij de styling van de tabs specifiek merkte ik dat iedere tab precies dezelfde styles had. Toen ik deze styling wou aanpassen, merkte ik al snel dat dit nogal vervelend was. Dit heb ik op simpele wijze opgelost; ik heb de styling in een aparte variabele gezet, en dit variabele als className property gebruikt op de components. Dit is ook te zien op de foto rechts.
+Een ander nadeel van Tailwind is dat het lastiger is om styling te hergebruiken. Zo heeft ieder component individueel een lijst aan classes wat de styling van alleen dat component aangeeft. Uiteindelijk is dit in mijn project niet echt een probleem geweest, maar bij de styling van de tabs specifiek merkte ik dat iedere tab precies dezelfde styles had. Toen ik deze styling wou aanpassen, merkte ik al snel dat dit nogal vervelend was. Dit heb ik op simpele wijze opgelost; ik heb de styling in een aparte variabele gezet, en dit variabele als className property gebruikt op de components. Dit is ook te zien op deze foto.
 
 <br clear="right">
 
