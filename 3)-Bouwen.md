@@ -37,7 +37,7 @@ Het project is geïnitialiseerd via de officiële Vercel website, en hierbij heb
 
 <img src="https://github.com/Robin1224/nextjs-crossmarx/assets/81151231/98d9a588-2b5d-4d24-8f80-a1b7dd050a2b" align="left" width="400">
 
-Voor alle styling van dit project heb ik gebruik gemaakt van Tailwind CSS. Tailwind is volledig gebaseerd op _utility-first components_. Dit betekent dat alle styling binnen in de Javascript staat. De styling is samengesteld uit een heleboel pre-made classes. Tijdens de build fase maakt Tailwind vervolgens een stylesheet waarin alleen de classes die in de Javascript gebruikt zijn verwerkt zijn. Dit maakt het makkelijk om snel te itereren en testen met mijn css. 
+Voor alle styling van dit project heb ik voor het eerst gebruik gemaakt van Tailwind CSS. Tailwind is volledig gebaseerd op _utility-first components_. Dit betekent dat alle styling binnen in de Javascript staat. De styling is samengesteld uit een heleboel pre-made classes. Tijdens de build fase maakt Tailwind vervolgens een stylesheet waarin alleen de classes die in de Javascript gebruikt zijn verwerkt zijn. Dit maakt het makkelijk om snel te itereren en testen met mijn css. 
 
 Wanneer ik de styling van een component wil veranderen, hoef ik dit component alleen maar te vinden binnen mijn javascript, en kan ik hier dan makkelijk en snel de styling veranderen. Hierdoor kan ik snel verschillende stylings uitproberen om te zien welke het beste werkt.
 
@@ -45,9 +45,19 @@ Wanneer ik de styling van een component wil veranderen, hoef ik dit component al
 
 Het grootste nadeel van Tailwind is echter dat het ervoor zorgt dat de Javascript code minder overzichtelijk wordt. Iedere component krijgt een hele hoop classes, waardoor het lastiger is om de structuur van de code te zien. Persoonlijk vind ik dit echter geen probleem. Ik kan mij voorstellen dat bij projecten op grotere schaal dit voor problemen kan zorgen, maar zelf had ik er maar weinig last van.
 
-Een ander nadeel van Tailwind is dat het lastiger is om styling te hergebruiken. Zo heeft ieder component individueel een lijst aan classes wat de styling van alleen dat component aangeeft. Uiteindelijk is dit in mijn project niet echt een probleem geweest, maar bij de styling van de tabs specifiek merkte ik dat iedere tab precies dezelfde styles had. Toen ik deze styling wou aanpassen, merkte ik al snel dat dit nogal vervelend was. Dit heb ik op simpele wijze opgelost; ik heb de styling in een aparte variabele gezet, en dit variabele als className property gebruikt op de components. Dit is ook te zien op deze foto.
+Een ander nadeel van Tailwind is dat het lastiger is om styling te hergebruiken. Zo heeft ieder component individueel een lijst aan classes wat de styling van alleen dat component aangeeft. Uiteindelijk is dit in mijn project niet echt een probleem geweest, maar bij de styling van de tabs specifiek merkte ik dat iedere tab precies dezelfde styles had. Toen ik deze styling wou aanpassen, merkte ik al snel dat dit nogal vervelend was. Dit heb ik op simpele wijze opgelost; ik heb de styling in een aparte variabele gezet, en dit variabele als className property gebruikt op de components. Dit is ook te zien op deze screenshot.
 
 <br clear="right">
+
+## Typescript
+
+Ook heb ik in dit project voor het eerst Typescript gebruikt. Normaal is Javascript _dynamically typed_, wat in principe betekent dat het type van een variabele (string, number, function, etc) af hangt van de value die het toegewezen krijgt. Wanneer je een value binnen aanhalingstekens zet bijvoorbeeld ("value"), dan maakt javascript er automatisch een string van. Assign je een nummer als value (43), dan maakt Javascript er automatisch een number type van.
+
+Typescript zorgt ervoor dat ieder variabele (en argumenten van functies) een specifiek type toegewezen krijgt. Dit is iets extra werk, en een nieuwe structuur 
+
+Dit is niet per se erg, maar het kan een paar nadelen met zich meebrengen: 
+* Debugging
+  _Bij een dynamically typed language, is het soms lastiger fouten op te sporen. Wanneer een _
 
 # Code conventies
 
