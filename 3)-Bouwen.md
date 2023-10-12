@@ -15,7 +15,7 @@ Ik ben daarom tegen veel dingen aangelopen, en uiteindelijk heb bijvoorbeeld ik 
 
 # Kenmerken
 
-<img src="https://github.com/Robin1224/nextjs-crossmarx/assets/81151231/7eb2345b-70aa-4405-91a5-b898e3a2ba3f" align="right" width="300"> 
+<img src="https://github.com/Robin1224/nextjs-crossmarx/assets/81151231/7eb2345b-70aa-4405-91a5-b898e3a2ba3f" align="right" width="350"> 
 
 ## NextJS
 
