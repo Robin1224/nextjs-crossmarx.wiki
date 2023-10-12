@@ -23,11 +23,13 @@ Dit project is gemaakt in NextJS als React framework. Dit betekent dat ik NextJS
 
 Omdat ik tabs heb gebruikt van RadixUI heb ik ervoor gekozen om mijn pagina's als verschillende componenten te maken op 1 pagina. Dit betekent echter dat ik niet alle functionaliteit van Next volledig benut, en in de toekomst wil ik deze component structuur dan ook omzetten naar meerdere pagina's, waarbij ik dan de Next Router gebruik voor een betere gebruikers en developers ervaring.
 
-Het project is geïnitialiseerd via de officiële Vercel website, en hierbij heb ik een template gekozen waar Tailwind en Typescript alvast geconfigureerd zijn. Deze twee libraries heb ik dan ook uitgebreid toegepast bij het maken van dit project.
-
 &nbsp;
 
 <img src="https://github.com/Robin1224/nextjs-crossmarx/assets/81151231/f7c39c7c-136b-4d0e-aafa-7ab3f45dd907" width="400">
+
+&nbsp;
+
+Het project is geïnitialiseerd via de officiële Vercel website, en hierbij heb ik een template gekozen waar Tailwind en Typescript alvast geconfigureerd zijn. Deze twee libraries heb ik dan ook uitgebreid toegepast bij het maken van dit project.
 
 <br clear="right">
 
