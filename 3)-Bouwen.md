@@ -27,7 +27,7 @@ Het project is geïnitialiseerd via de officiële Vercel website, en hierbij heb
 
 &nbsp;
 
-<img src="https://github.com/Robin1224/nextjs-crossmarx/assets/81151231/f7c39c7c-136b-4d0e-aafa-7ab3f45dd907" width="600">
+<img src="https://github.com/Robin1224/nextjs-crossmarx/assets/81151231/f7c39c7c-136b-4d0e-aafa-7ab3f45dd907" width="400">
 
 <br clear="right">
 
