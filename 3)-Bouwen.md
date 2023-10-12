@@ -15,7 +15,7 @@ Ik ben daarom tegen veel dingen aangelopen, en uiteindelijk heb bijvoorbeeld ik 
 
 # Kenmerken
 
-<img src="https://github.com/Robin1224/nextjs-crossmarx/assets/81151231/7eb2345b-70aa-4405-91a5-b898e3a2ba3f" align="right" width="300"> 
+<img src="https://github.com/Robin1224/nextjs-crossmarx/assets/81151231/7eb2345b-70aa-4405-91a5-b898e3a2ba3f" align="right" width="400"> 
 
 ## NextJS
 
@@ -25,7 +25,7 @@ Omdat ik tabs heb gebruikt van RadixUI heb ik ervoor gekozen om mijn pagina's al
 
 &nbsp;
 
-<img src="https://github.com/Robin1224/nextjs-crossmarx/assets/81151231/f7c39c7c-136b-4d0e-aafa-7ab3f45dd907" width="400">
+<img src="https://github.com/Robin1224/nextjs-crossmarx/assets/81151231/f7c39c7c-136b-4d0e-aafa-7ab3f45dd907" width="300">
 
 &nbsp;
 
