@@ -1,8 +1,12 @@
 Ik heb op Donderdag 12 Oktober een review gehad met mijn opdrachtgever. Hier heb ik, samen met de rest van de studenten die Crossmarx als opdrachtgever hebben, een Teams meeting gehouden met Michel (de opdrachtgever). Wij hebben ons werk getoond, en hier kwamen een aantal punten uit voort.
 
+&nbsp;
+
 # Meeting
 
 Iedereen heeft individueel gewerkt en dus ook individueel één voor één zijn of haar werk getoond aan Michel. Na het tonen van ons werk kwamen er een paar punten herhaaldelijk naar voren.
+
+&nbsp;
 
 ## Feedback
 
@@ -18,5 +22,7 @@ Iedereen heeft individueel gewerkt en dus ook individueel één voor één zijn 
     > Dit betekent dat het eindresultaat niet 1 score moet zijn. De opdrachtgever wil dat je als eindgebruiker inzicht krijgt over hoe je er voor staat met betrekking tot iedere categorie.
 * Ondernemers moeten _zichzelf_ meer inzicht kunnen geven
   > Dit is waar op gefocust moet worden
+
+&nbsp;
 
 Vanwege tijdsnood aan de kant van de opdrachtgever, was er geen tijd om uitgebreid individueel feedback te geven, en was de feedback dus vrij algemeen en gericht op de groep als geheel. Echter kreeg ik zelf wel de feedback dat de opdrachtgever meer geïnteresseerd was in een resultatenpagina, terwijl ikzelf eerst aan een dashboard pagina gewerkt heb.
