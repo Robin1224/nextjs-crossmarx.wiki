@@ -53,11 +53,17 @@ Een ander nadeel van Tailwind is dat het lastiger is om styling te hergebruiken.
 
 Ook heb ik in dit project voor het eerst Typescript gebruikt. Normaal is Javascript _dynamically typed_, wat in principe betekent dat het type van een variabele (string, number, function, etc) af hangt van de value die het toegewezen krijgt. Wanneer je een value binnen aanhalingstekens zet bijvoorbeeld ("value"), dan maakt javascript er automatisch een string van. Assign je een nummer als value (43), dan maakt Javascript er automatisch een number type van.
 
-Typescript zorgt ervoor dat ieder variabele (en argumenten van functies) een specifiek type toegewezen krijgt. Dit is iets extra werk, en een nieuwe structuur 
+Typescript zorgt ervoor dat ieder variabele (en argumenten van functies) een specifiek type toegewezen krijgt. Dit is iets extra werk, en dit is een hele nieuwe structuur als je vanilla JS gewend bent (zoals ik), maar uiteindelijk zorgt het wel voor meer overzicht. Er is niet per se een beter dan de ander, maar static typing kan wel een aantal voordelen met zich meebrengen.
 
-Dit is niet per se erg, maar het kan een paar nadelen met zich meebrengen: 
-* Debugging
-  _Bij een dynamically typed language, is het soms lastiger fouten op te sporen. Wanneer een _
+### Voordelen typescript
+
+* **Debugging**  
+  
+  Bij een dynamically typed language, is het soms lastiger fouten op te sporen. Veel fouten presenteren zichzelf pas bij het testen, en zijn daardoor ook makkelijk te missen als je een specifieke edge case niet (goed) getest hebt. Wanneer je project statically typed is, kan de compiler veel problemen al vinden voordat je überhaupt hoeft te testen. Als je ergens in je code bijvoorbeeld een knop hebt die een nummer toewijst aan een variabele wat eigenlijk een string is, zou je dit normaal pas tegenkomen wanneer je deze knop indrukt. Met Typescript krijg je echter meteen al een foutmelding. Omdat je bij het maken van de variabele de type string toewijst, weet de compiler meteen al dat er nooit een number value aan toegewezen kan worden.
+  
+* **Developer experience**
+
+  Ook bepaalde elementen van de developer experience zijn fijner wanneer er in Typescript gewerkt wordt. `TODO: CONTINUE`
 
 # Code conventies
 
