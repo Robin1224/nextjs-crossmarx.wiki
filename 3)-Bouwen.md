@@ -67,7 +67,9 @@ Typescript zorgt ervoor dat ieder variabele (en argumenten van functies) een spe
   
 * **Developer experience**
 
-  Ook bepaalde elementen van de developer experience zijn fijner wanneer er in Typescript gewerkt wordt. `TODO: CONTINUE`
+  <img src="https://github.com/Robin1224/nextjs-crossmarx/assets/81151231/e0a36067-ee89-42df-ae76-dd5338cad113" align="right" width="800">
+
+  Ook bepaalde elementen van de developer experience zijn fijner wanneer er in Typescript gewerkt wordt. Zo kan de code editor bij het hoveren van bepaalde objecten meer informatie geven, omdat het duidelijker is wat alles doet wanneer het statisch aangegeven is en niet zomaar kan veranderen. Daarnaast kan de editor bijvoorbeeld ook betere autocomplete bieden wanneer de typering statisch aangegeven is.
 
 &nbsp;
 
