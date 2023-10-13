@@ -13,6 +13,8 @@ Ik ben daarom tegen veel dingen aangelopen, en uiteindelijk heb bijvoorbeeld ik 
 
 > Mijn doel deze sprint was om de home pagina (grotendeels) af te krijgen, de functionaliteit van de tabs werkend te hebben, en een basis te leggen voor de authenticatie.
 
+&nbsp;
+
 # Kenmerken
 
 <img src="https://github.com/Robin1224/nextjs-crossmarx/assets/81151231/7eb2345b-70aa-4405-91a5-b898e3a2ba3f" align="right" width="350"> 
@@ -32,6 +34,8 @@ Omdat ik tabs heb gebruikt van RadixUI heb ik ervoor gekozen om mijn pagina's al
 Het project is geïnitialiseerd via de officiële Vercel website, en hierbij heb ik een template gekozen waar Tailwind en Typescript alvast geconfigureerd zijn. Deze twee libraries heb ik dan ook uitgebreid toegepast bij het maken van dit project.
 
 <br clear="right">
+
+&nbsp;
 
 ## Tailwind CSS
 
@@ -64,6 +68,8 @@ Typescript zorgt ervoor dat ieder variabele (en argumenten van functies) een spe
 * **Developer experience**
 
   Ook bepaalde elementen van de developer experience zijn fijner wanneer er in Typescript gewerkt wordt. `TODO: CONTINUE`
+
+&nbsp;
 
 # Code conventies
 
