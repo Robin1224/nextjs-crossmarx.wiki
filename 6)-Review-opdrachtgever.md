@@ -1,4 +1,4 @@
-Ik heb op Donderdag 12 Oktober een review gehad met mijn opdrachtgever. Hier heb ik, samen met de rest van de studenten die Crossmarx als opdrachtgever hebben, een Teams meeting gehouden met Michel (de opdrachtgever). Wij hebben ons werk getoond, en hier kwamen een aantal punten uit voort.
+Ik heb op Donderdag 12 oktober een review gehad met mijn opdrachtgever. Hier heb ik, samen met de rest van de studenten die Crossmarx als opdrachtgever hebben, een Teams meeting gehouden met Michel (de opdrachtgever). Wij hebben ons werk getoond, en hier kwamen een aantal punten uit voort.
 
 &nbsp;
 
